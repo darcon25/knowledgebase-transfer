@@ -1621,3 +1621,13 @@ curl failed to verify the legitimacy of the se
 [2026-11-28 18:33:00] ✅ 毛利率 60 檔（2026Q3）
 [2026-11-28 18:34:28] ✅ 新聞 59/59 檔有結果
 [2026-11-28 18:34:28] === 抓取完成 ===
+[2026-11-29 17:12:51] ⚠️ git pull 失敗，仍檢查本機指令：fatal: unable to access 'https://github.com/darcon25/knowledgebase-transfer/': C
+[2026-11-29 18:31:06] === 開始抓取（64 檔）===
+[2026-11-29 18:32:46] ⚠️  第 1/3 次失敗：https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL — HTTPSConnectionPool(host='openapi.twse.com.tw', port=443): Max retries exceeded with url: /v1/exchangeReport/BWIBBU_ALL (Caused by NameResolutionError("HTTPSConnection(host='openapi.twse.com.tw', port=443): Failed to resolve 'openapi.twse.com.tw' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-11-29 18:39:12] ✅ 估值 61 檔（資料日 2026-11-27）
+[2026-11-29 18:39:13] ✅ 月營收 61 檔（2026-10）
+[2026-11-29 18:39:14] ✅ 毛利率 60 檔（2026Q3）
+[2026-11-29 19:01:44] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%BE%B7%E5%AE%8F%205475&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%BE%B7%E5%AE%8F%205475&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-11-29 19:01:57] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E9%A8%B0%E8%BC%9D%E9%9B%BB%E5%AD%90-KY%206672&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E9%A8%B0%E8%BC%9D%E9%9B%BB%E5%AD%90-KY%206672&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-11-29 19:03:15] ✅ 新聞 59/59 檔有結果
+[2026-11-29 19:03:15] === 抓取完成 ===
