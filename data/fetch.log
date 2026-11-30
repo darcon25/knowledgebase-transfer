@@ -1631,3 +1631,14 @@ curl failed to verify the legitimacy of the se
 [2026-11-29 19:01:57] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E9%A8%B0%E8%BC%9D%E9%9B%BB%E5%AD%90-KY%206672&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E9%A8%B0%E8%BC%9D%E9%9B%BB%E5%AD%90-KY%206672&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
 [2026-11-29 19:03:15] ✅ 新聞 59/59 檔有結果
 [2026-11-29 19:03:15] === 抓取完成 ===
+[2026-11-30 09:13:52] ⚠️ git pull 失敗，仍檢查本機指令：fatal: unable to access 'https://github.com/darcon25/knowledgebase-transfer/': R
+[2026-11-30 18:30:02] === 開始抓取（64 檔）===
+[2026-11-30 18:30:05] ✅ 估值 61 檔（資料日 2026-11-27）
+[2026-11-30 18:30:16] ✅ 月營收 61 檔（2026-10）
+[2026-11-30 18:30:22] ✅ 毛利率 60 檔（2026Q3）
+[2026-11-30 18:31:02] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%8F%B0%E8%99%B9%208039&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%99%B9%208039&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-11-30 18:31:32] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E8%81%AF%E7%99%BC%E7%A7%91%202454&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E8%81%AF%E7%99%BC%E7%A7%91%202454&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-11-30 18:31:44] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E7%B2%BE%E6%B8%AC%206510&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E7%B2%BE%E6%B8%AC%206510&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-11-30 18:31:56] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E7%BE%A4%E8%81%AF%208299&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E7%BE%A4%E8%81%AF%208299&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-11-30 18:32:26] ✅ 新聞 59/59 檔有結果
+[2026-11-30 18:32:26] === 抓取完成 ===
