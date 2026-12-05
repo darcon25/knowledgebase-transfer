@@ -5960,3 +5960,77 @@ fatal: unable to access 'https://github.com/darcon25/knowledgebase-transfer/': R
    數字不符: 0
    資料過期: 0
 ----- git 備份 -----
+✅ 已推上 GitHub
+===== 2026-12-05 04:38:49 每日更新結束 =====
+----- git pull -----
+From https://github.com/darcon25/knowledgebase-transfer
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+✅ 已同步遠端
+===== 2026-12-05 18:42:03 每日更新開始（/Library/Frameworks/Python.framework/Versions/3.14/bin/python3）=====
+[2026-12-05 18:42:03] === 開始抓取（64 檔）===
+[2026-12-05 18:42:05] ✅ 估值 61 檔（資料日 2026-12-04）
+[2026-12-05 18:42:06] ✅ 月營收 61 檔（2026-10）
+[2026-12-05 18:42:06] ✅ 毛利率 60 檔（2026Q3）
+[2026-12-05 19:06:02] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%8D%97%E9%9B%BB%208046&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Read timed out. (read timeout=30)
+[2026-12-06 00:02:31] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E9%95%B7%E5%BB%A3%207795&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E9%95%B7%E5%BB%A3%207795&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by ConnectTimeoutError(<HTTPSConnection(host='news.google.com', port=443) at 0x106327ed0>, 'Connection to news.google.com timed out. (connect timeout=30)'))
+[2026-12-06 01:06:59] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E7%89%A7%E5%BE%B7%203563&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E7%89%A7%E5%BE%B7%203563&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 01:41:13] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E7%94%B1%E7%94%B0%203455&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E7%94%B1%E7%94%B0%203455&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:14:48] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+[2026-12-06 02:30:18] ⚠️  第 2/3 次失敗：https://news.google.com/rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:24] ⚠️  第 3/3 次失敗：https://news.google.com/rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:24] ⚠️  2301 光寶科 新聞抓取失敗：https://news.google.com/rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant 重試 3 次仍失敗：HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:24] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%202330&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%202330&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:29] ⚠️  第 2/3 次失敗：https://news.google.com/rss/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%202330&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%202330&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:34] ⚠️  第 3/3 次失敗：https://news.google.com/rss/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%202330&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%202330&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:34] ⚠️  2330 台積電 新聞抓取失敗：https://news.google.com/rss/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%202330&hl=zh-TW&gl=TW&ceid=TW:zh-Hant 重試 3 次仍失敗：HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%202330&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:35] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%BB%A3%E9%81%94%202382&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%BB%A3%E9%81%94%202382&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:40] ⚠️  第 2/3 次失敗：https://news.google.com/rss/search?q=%E5%BB%A3%E9%81%94%202382&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%BB%A3%E9%81%94%202382&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:45] ⚠️  第 3/3 次失敗：https://news.google.com/rss/search?q=%E5%BB%A3%E9%81%94%202382&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%BB%A3%E9%81%94%202382&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:45] ⚠️  2382 廣達 新聞抓取失敗：https://news.google.com/rss/search?q=%E5%BB%A3%E9%81%94%202382&hl=zh-TW&gl=TW&ceid=TW:zh-Hant 重試 3 次仍失敗：HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%BB%A3%E9%81%94%202382&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:46] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E7%B7%AF%E5%89%B5%203231&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E7%B7%AF%E5%89%B5%203231&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:51] ⚠️  第 2/3 次失敗：https://news.google.com/rss/search?q=%E7%B7%AF%E5%89%B5%203231&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E7%B7%AF%E5%89%B5%203231&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:56] ⚠️  第 3/3 次失敗：https://news.google.com/rss/search?q=%E7%B7%AF%E5%89%B5%203231&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E7%B7%AF%E5%89%B5%203231&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:56] ⚠️  3231 緯創 新聞抓取失敗：https://news.google.com/rss/search?q=%E7%B7%AF%E5%89%B5%203231&hl=zh-TW&gl=TW&ceid=TW:zh-Hant 重試 3 次仍失敗：HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E7%B7%AF%E5%89%B5%203231&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:30:57] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E9%B4%BB%E6%B5%B7%202317&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E9%B4%BB%E6%B5%B7%202317&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:31:02] ⚠️  第 2/3 次失敗：https://news.google.com/rss/search?q=%E9%B4%BB%E6%B5%B7%202317&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E9%B4%BB%E6%B5%B7%202317&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:47:11] ⚠️  第 3/3 次失敗：https://news.google.com/rss/search?q=%E9%B4%BB%E6%B5%B7%202317&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E9%B4%BB%E6%B5%B7%202317&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:47:11] ⚠️  2317 鴻海 新聞抓取失敗：https://news.google.com/rss/search?q=%E9%B4%BB%E6%B5%B7%202317&hl=zh-TW&gl=TW&ceid=TW:zh-Hant 重試 3 次仍失敗：HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E9%B4%BB%E6%B5%B7%202317&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-06 02:47:11] ✅ 新聞 54/59 檔有結果，無結果：2301,2330,2382,3231,2317
+[2026-12-06 02:47:11] === 抓取完成 ===
+⏭  2026Q3.json 已有 56 家，跳過
+⏭  2026Q2.json 已有 61 家，跳過
+⏭  2026Q1.json 已有 61 家，跳過
+⏭  2025Q4.json 已有 61 家，跳過
+⏭  2025Q3.json 已有 61 家，跳過
+⏭  2025Q2.json 已有 61 家，跳過
+⏭  2025Q1.json 已有 59 家，跳過
+⏭  2024Q4.json 已有 61 家，跳過
+
+完成：新增/更新 0 季，跳過 8 季
+
+===== 完成 =====
+處理 0 篇：補到圖 0 篇、確認沒圖 0 篇、失敗 0 篇、原貼文已不存在 0 篇
+[2026-12-06 02:47:12] 沒有待讀圖的檔案，不啟動 Claude
+✅ 頁面：新建 0、更新 77（營收 2026-10、估值 2026-12-05、毛利率 2026Q3）
+✅ 今日值得注意：估值跳動 11、動能轉折 19、值得推播 3 項
+[2026-12-06 02:47:12] 沒有未消化的檔案，不啟動 Claude
+⚠️  推播第 1/3 次失敗（連線失敗）
+⚠️  推播第 1/3 次失敗（連線失敗）
+⚠️  推播第 2/3 次失敗（連線失敗）
+⚠️  推播第 2/3 次失敗（連線失敗）
+⚠️  推播第 3/3 次失敗（連線失敗）
+⚠️  推播第 3/3 次失敗（連線失敗）
+✅ 健檢完成：2 項問題，已寫入 wiki/health.md
+   重複存檔: 0
+   尚未消化: 0
+   疑似截斷: 0
+   圖片未確認: 0
+   圖片張數對不上: 1
+   圖片連結壞掉: 0
+   圖片尚未判讀: 0
+   斷連結: 0
+   孤島頁: 1
+   數字不符: 0
+   資料過期: 0
+----- git 備份 -----
