@@ -6091,3 +6091,53 @@ fatal: unable to access 'https://github.com/darcon25/knowledgebase-transfer/': R
    數字不符: 0
    資料過期: 0
 ----- git 備份 -----
+✅ 已推上 GitHub
+===== 2026-12-07 07:33:10 每日更新結束 =====
+----- git pull -----
+fatal: unable to access 'https://github.com/darcon25/knowledgebase-transfer/': Resolving timed out after 922778 milliseconds
+⚠️ git pull 失敗，繼續用本機現有檔案（可能漏掉 n8n 新存的）
+===== 2026-12-07 18:57:54 每日更新開始（/Library/Frameworks/Python.framework/Versions/3.14/bin/python3）=====
+[2026-12-07 18:57:54] === 開始抓取（64 檔）===
+[2026-12-07 19:11:00] ✅ 估值 61 檔（資料日 2026-12-04）
+[2026-12-07 19:11:10] ✅ 月營收 61 檔（2026-10）
+[2026-12-07 19:11:10] ✅ 毛利率 60 檔（2026Q3）
+[2026-12-07 19:14:25] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%8D%97%E4%BA%9E%201303&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%8D%97%E4%BA%9E%201303&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NewConnectionError("HTTPSConnection(host='news.google.com', port=443): Failed to establish a new connection: [Errno 51] Network is unreachable"))
+[2026-12-07 19:48:29] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%8F%B0%E7%8E%BB%201802&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%8F%B0%E7%8E%BB%201802&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-07 20:04:08] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E8%87%BB%E9%BC%8E-KY%204958&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E8%87%BB%E9%BC%8E-KY%204958&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-12-07 20:12:14] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E7%BE%A4%E7%BF%8A%206664&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E7%BE%A4%E7%BF%8A%206664&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-12-07 22:45:04] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%203017&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%A5%87%E9%8B%90%203017&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NewConnectionError("HTTPSConnection(host='news.google.com', port=443): Failed to establish a new connection: [Errno 65] No route to host"))
+[2026-12-07 23:52:36] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%81%A5%E7%AD%96%203653&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%81%A5%E7%AD%96%203653&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-08 00:59:48] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E9%AB%98%E5%8A%9B%208996&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E9%AB%98%E5%8A%9B%208996&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-08 02:05:32] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
+[2026-12-08 02:06:28] ✅ 新聞 58/59 檔有結果，無結果：3163
+[2026-12-08 02:06:28] === 抓取完成 ===
+⏭  2026Q3.json 已有 56 家，跳過
+⏭  2026Q2.json 已有 61 家，跳過
+⏭  2026Q1.json 已有 61 家，跳過
+⏭  2025Q4.json 已有 61 家，跳過
+⏭  2025Q3.json 已有 61 家，跳過
+⏭  2025Q2.json 已有 61 家，跳過
+⏭  2025Q1.json 已有 59 家，跳過
+⏭  2024Q4.json 已有 61 家，跳過
+
+完成：新增/更新 0 季，跳過 8 季
+
+===== 完成 =====
+處理 0 篇：補到圖 0 篇、確認沒圖 0 篇、失敗 0 篇、原貼文已不存在 0 篇
+[2026-12-08 02:06:29] 沒有待讀圖的檔案，不啟動 Claude
+✅ 頁面：新建 0、更新 77（營收 2026-10、估值 2026-12-07、毛利率 2026Q3）
+✅ 今日值得注意：估值跳動 12、動能轉折 19、值得推播 4 項
+[2026-12-08 02:06:29] 沒有未消化的檔案，不啟動 Claude
+✅ 健檢完成：2 項問題，已寫入 wiki/health.md
+   重複存檔: 0
+   尚未消化: 0
+   疑似截斷: 0
+   圖片未確認: 0
+   圖片張數對不上: 1
+   圖片連結壞掉: 0
+   圖片尚未判讀: 0
+   斷連結: 0
+   孤島頁: 1
+   數字不符: 0
+   資料過期: 0
+----- git 備份 -----
