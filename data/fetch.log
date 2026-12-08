@@ -1790,3 +1790,14 @@ curl failed to verify the legitimacy of the se
 [2026-12-08 02:05:32] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%E5%85%89%E5%AF%B6%E7%A7%91%202301&hl=zh-TW&gl=TW&ceid=TW:zh-Hant (Caused by NameResolutionError("HTTPSConnection(host='news.google.com', port=443): Failed to resolve 'news.google.com' ([Errno 8] nodename nor servname provided, or not known)"))
 [2026-12-08 02:06:28] ✅ 新聞 58/59 檔有結果，無結果：3163
 [2026-12-08 02:06:28] === 抓取完成 ===
+[2026-12-08 02:40:23] ⚠️ git pull 失敗，仍檢查本機指令：fatal: unable to access 'https://github.com/darcon25/knowledgebase-transfer/': R
+[2026-12-08 18:30:04] === 開始抓取（64 檔）===
+[2026-12-08 18:30:19] ✅ 估值 61 檔（資料日 2026-12-07）
+[2026-12-08 18:30:25] ✅ 月營收 61 檔（2026-10）
+[2026-12-08 18:30:26] ✅ 毛利率 60 檔（2026Q3）
+[2026-12-08 18:30:57] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%8F%B0%E9%83%A1%206269&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E9%83%A1%206269&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-12-08 18:31:13] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E6%95%98%E8%B1%90%203485&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E6%95%98%E8%B1%90%203485&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-12-08 18:31:46] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E4%B8%8A%E8%A9%AE%203363&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E4%B8%8A%E8%A9%AE%203363&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-12-08 18:32:15] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E9%B4%BB%E6%B5%B7%202317&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E9%B4%BB%E6%B5%B7%202317&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-12-08 18:32:22] ✅ 新聞 59/59 檔有結果
+[2026-12-08 18:32:22] === 抓取完成 ===
