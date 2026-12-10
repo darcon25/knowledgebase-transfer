@@ -1814,3 +1814,11 @@ curl failed to verify the legitimacy of the se
 [2026-12-09 18:32:14] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E9%9B%99%E9%B4%BB%203324&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E9%9B%99%E9%B4%BB%203324&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
 [2026-12-09 18:32:35] ✅ 新聞 58/59 檔有結果，無結果：3455
 [2026-12-09 18:32:35] === 抓取完成 ===
+[2026-12-10 18:30:02] === 開始抓取（64 檔）===
+[2026-12-10 18:30:04] ✅ 估值 61 檔（資料日 2026-12-09）
+[2026-12-10 18:30:08] ✅ 月營收 61 檔（2026-10）
+[2026-12-10 18:30:12] ✅ 毛利率 60 檔（2026Q3）
+[2026-12-10 18:31:06] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E7%BE%A4%E7%BF%8A%206664&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E7%BE%A4%E7%BF%8A%206664&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-12-10 18:31:54] ⚠️  第 1/3 次失敗：https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%203017&hl=zh-TW&gl=TW&ceid=TW:zh-Hant — 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%A5%87%E9%8B%90%203017&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[2026-12-10 18:32:18] ✅ 新聞 59/59 檔有結果
+[2026-12-10 18:32:18] === 抓取完成 ===
