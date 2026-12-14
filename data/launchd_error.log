@@ -52,3 +52,4 @@ curl: (6) Could not resolve host: api.telegram.org
 curl: (6) Could not resolve host: api.telegram.org
 curl: (6) Could not resolve host: api.telegram.org
 curl: (28) Resolving timed out after 658325 milliseconds
+curl: (6) Could not resolve host: api.telegram.org
